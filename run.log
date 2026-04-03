@@ -1,0 +1,25 @@
+2026-04-03T11:44:21 | INFO     | ============================================================
+2026-04-03T11:44:21 | INFO     | MLOps Batch Job STARTED
+2026-04-03T11:44:21 | INFO     | Input:   data.csv
+2026-04-03T11:44:21 | INFO     | Config:  config.yaml
+2026-04-03T11:44:21 | INFO     | Output:  metrics.json
+2026-04-03T11:44:21 | INFO     | Log:     run.log
+2026-04-03T11:44:21 | INFO     | ============================================================
+2026-04-03T11:44:21 | INFO     | Loading config from: config.yaml
+2026-04-03T11:44:21 | INFO     | Config validated — seed=42, window=5, version=v1
+2026-04-03T11:44:21 | INFO     | Random seed set to 42
+2026-04-03T11:44:21 | INFO     | Loading dataset from: data.csv
+2026-04-03T11:44:21 | INFO     | Dataset loaded: 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-04-03T11:44:21 | INFO     | Computing rolling mean with window=5
+2026-04-03T11:44:21 | INFO     | Rolling mean computed. Valid rows (window satisfied): 9996 / 10000
+2026-04-03T11:44:21 | INFO     | Generating binary signal: 1 if close > rolling_mean, else 0
+2026-04-03T11:44:21 | INFO     | Signal generated for 9996 rows
+2026-04-03T11:44:21 | INFO     | ----------------------------------------
+2026-04-03T11:44:21 | INFO     | METRICS SUMMARY
+2026-04-03T11:44:21 | INFO     |   rows_processed : 9996
+2026-04-03T11:44:21 | INFO     |   signal_rate    : 0.4991
+2026-04-03T11:44:21 | INFO     |   latency_ms     : 114
+2026-04-03T11:44:21 | INFO     | ----------------------------------------
+2026-04-03T11:44:21 | INFO     | Metrics written to metrics.json
+2026-04-03T11:44:21 | INFO     | MLOps Batch Job COMPLETED — status: success
+2026-04-03T11:44:21 | INFO     | ============================================================
